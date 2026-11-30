@@ -1,19 +1,12 @@
 STATS|78.2|22.1
-🏆 Αργεντινή Primera 🇦🇷|Rosario Central vs Barracas Central|29/11 22:01|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Rosario Central (72.7%) | Πιθανό Σκορ: 1-0 (13.2%)
-🏆 Primeira Liga - Portugal|FC Porto vs Sporting Lisbon|29/11 22:32|Under 2.5 1.27 (78.7%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: FC Porto (99.9%) | Πιθανό Σκορ: 1-0 (29.1%)
-🏆 Primera División - Chile|Universidad Católica (CHI) vs Huachipato|29/11 23:01|Under 2.5 1.63 (61.3%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Universidad Católica (CHI) (93.7%) | Πιθανό Σκορ: 2-0 (23.3%)
-🏆 Primera División - Chile|Deportes Concepción vs Universidad de Chile|29/11 23:02|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Universidad de Chile (97.1%) | Πιθανό Σκορ: 0-2 (23.1%)
-🏆 Brazil Série A|Mirassol vs Atletico Paranaense|29/11 23:30|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Mirassol (97.7%) | Πιθανό Σκορ: 2-0 (23.4%)
-🏆 Brazil Série A|Internacional vs Bragantino-SP|29/11 23:31|Over 1.5 1.50 (66.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Internacional (87.0%) | Πιθανό Σκορ: 2-0 (20.1%)
-🏆 Brazil Série A|Corinthians vs Grêmio|29/11 23:32|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Corinthians (91.6%) | Πιθανό Σκορ: 2-0 (20.6%)
-🏆 Brazil Série A|Atletico Mineiro vs Vasco da Gama|30/11 00:30|Over 2.5 1.82 (54.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Atletico Mineiro (58.7%) | Πιθανό Σκορ: 1-1 (11.9%)
-🏆 Primera División - Chile|Audax Italiano vs Palestino|30/11 01:30|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Audax Italiano (54.2%) | Πιθανό Σκορ: 1-1 (12.2%)
-🏆 Αργεντινή Primera 🇦🇷|Boca Juniors vs Gimnasia La Plata|30/11 01:30|Over 2.5 1.75 (57.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Boca Juniors (86.4%) | Πιθανό Σκορ: 2-0 (18.3%)
-🏆 Primera División - Chile|Ñublense vs Cobresal|30/11 01:30|Over 2.5 1.70 (58.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Ñublense (75.5%) | Πιθανό Σκορ: 2-0 (11.9%)
-🏆 Primera División - Chile|Everton de Viña del Mar vs O'Higgins|30/11 01:30|Over 2.5 1.79 (55.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Everton de Viña del Mar (66.9%) | Πιθανό Σκορ: 1-0 (12.1%)
-🏆 Primera División - Chile|Union La Calera vs Universidad de Concepción|30/11 01:30|Over 2.5 1.81 (55.2%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Union La Calera (69.0%) | Πιθανό Σκορ: 1-0 (12.5%)
-🏆 Liga MX|Guadalajara vs Pachuca|30/11 03:07|Over 2.5 1.77 (56.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Guadalajara (76.6%) | Πιθανό Σκορ: 2-0 (14.4%)
-🏆 Liga MX|Cruz Azul vs León|30/11 05:00|Over 2.5 1.65 (60.6%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Cruz Azul (69.2%) | Πιθανό Σκορ: 2-0 (10.0%)
+🏆 Turkey Super League|Goztepe vs Trabzonspor|30/11 18:00|Over 2.5 1.66 (60.2%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Trabzonspor (63.4%) | Πιθανό Σκορ: 1-2 (9.8%)
+🏆 Premier League - Russia|FC Fakel Voronezh vs Spartak Moscow|30/11 18:30|Over 1.5 1.39 (72.2%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Spartak Moscow (80.4%) | Πιθανό Σκορ: 0-1 (18.5%)
+🏆 Serie A - Italy|Lecce vs Atalanta BC|30/11 19:30|Over 2.5 1.53 (65.4%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Atalanta BC (67.9%) | Πιθανό Σκορ: 1-2 (9.9%)
+🏆 Turkey Super League|Besiktas JK vs Galatasaray|30/11 20:00|Over 2.5 1.72 (58.1%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Besiktas JK (59.1%) | Πιθανό Σκορ: 1-1 (10.1%)
+🏆 Ekstraklasa - Poland|Korona Kielce vs Cracovia Kraków|30/11 20:00|Over 2.5 1.97 (50.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Korona Kielce (58.1%) | Πιθανό Σκορ: 1-1 (11.9%)
+🏆 Denmark Superliga|OB Odense BK vs FC Nordsjaelland|30/11 20:00|Over 2.5 1.44 (69.4%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: FC Nordsjaelland (68.8%) | Πιθανό Σκορ: 0-2 (9.9%)
+🏆 Eliteserien - Norway|Lillestrom vs HamKam|30/11 20:00|Over 2.5 1.52 (65.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Lillestrom (71.8%) | Πιθανό Σκορ: 2-0 (10.8%)
+🏆 Serie B - Italy|US Catanzaro 1929 vs Avellino|30/11 21:30|Over 2.5 2.00 (50.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: US Catanzaro 1929 (50.4%) | Πιθανό Σκορ: 1-1 (12.2%)
 --- ΠΡΟΣΦΑΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ (RESULTS) ---
 🏁 Tigre vs Alianza Atletico | Score: 2-0 | Over 2.5 -> ❌ Χάθηκε στο γκολ
 🏁 America de Cali vs Macara | Score: 0-0 | Over 2.5 -> ❌ Κουβάς
