@@ -1,12 +1,12 @@
 STATS|78.2|22.1
-🏆 Turkey Super League|Goztepe vs Trabzonspor|30/11 18:00|Over 2.5 1.66 (60.2%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Trabzonspor (63.4%) | Πιθανό Σκορ: 1-2 (9.8%)
-🏆 Premier League - Russia|FC Fakel Voronezh vs Spartak Moscow|30/11 18:30|Over 1.5 1.39 (72.2%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Spartak Moscow (80.4%) | Πιθανό Σκορ: 0-1 (18.5%)
-🏆 Serie A - Italy|Lecce vs Atalanta BC|30/11 19:30|Over 2.5 1.53 (65.4%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Atalanta BC (67.9%) | Πιθανό Σκορ: 1-2 (9.9%)
-🏆 Turkey Super League|Besiktas JK vs Galatasaray|30/11 20:00|Over 2.5 1.72 (58.1%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Besiktas JK (59.1%) | Πιθανό Σκορ: 1-1 (10.1%)
-🏆 Ekstraklasa - Poland|Korona Kielce vs Cracovia Kraków|30/11 20:00|Over 2.5 1.97 (50.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Korona Kielce (58.1%) | Πιθανό Σκορ: 1-1 (11.9%)
-🏆 Denmark Superliga|OB Odense BK vs FC Nordsjaelland|30/11 20:00|Over 2.5 1.44 (69.4%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: FC Nordsjaelland (68.8%) | Πιθανό Σκορ: 0-2 (9.9%)
-🏆 Eliteserien - Norway|Lillestrom vs HamKam|30/11 20:00|Over 2.5 1.52 (65.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Lillestrom (71.8%) | Πιθανό Σκορ: 2-0 (10.8%)
-🏆 Serie B - Italy|US Catanzaro 1929 vs Avellino|30/11 21:30|Over 2.5 2.00 (50.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: US Catanzaro 1929 (50.4%) | Πιθανό Σκορ: 1-1 (12.2%)
+🏆 Γερμανία DFB Pokal 🇩🇪|Holstein Kiel vs 1. FC Köln|01/12 19:00|Over 2.5 1.55 (64.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: 1. FC Köln (69.3%) | Πιθανό Σκορ: 0-2 (10.0%)
+🏆 Γερμανία DFB Pokal 🇩🇪|VfB Stuttgart vs Dynamo Dresden|01/12 19:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: VfB Stuttgart (87.9%) | Πιθανό Σκορ: 2-0 (18.9%)
+🏆 Copa del Rey|Antequera CF vs Levante|01/12 20:00|Over 2.5 1.70 (58.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Levante (71.7%) | Πιθανό Σκορ: 0-1 (13.0%)
+🏆 Copa del Rey|Reus FC Reddis vs Real Racing Club de Santander|01/12 20:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Real Racing Club de Santander (83.4%) | Πιθανό Σκορ: 0-2 (17.1%)
+🏆 Copa del Rey|SD Huesca vs Girona|01/12 20:30|Over 2.5 1.85 (54.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Girona (66.0%) | Πιθανό Σκορ: 0-1 (12.0%)
+🏆 Copa del Rey|Albacete vs Las Palmas|01/12 21:00|Over 2.5 1.63 (61.3%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Albacete (62.3%) | Πιθανό Σκορ: 1-1 (9.8%)
+🏆 Copa del Rey|SD Ponferradina vs Andorra CF|01/12 21:00|Over 2.5 1.88 (53.2%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: SD Ponferradina (55.2%) | Πιθανό Σκορ: 1-1 (12.1%)
+🏆 League 1|Leyton Orient vs Peterborough United|01/12 21:00|Over 2.5 1.58 (63.3%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Leyton Orient (61.0%) | Πιθανό Σκορ: 1-1 (9.9%)
 --- ΠΡΟΣΦΑΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ (RESULTS) ---
 🏁 Tigre vs Alianza Atletico | Score: 2-0 | Over 2.5 -> ❌ Χάθηκε στο γκολ
 🏁 America de Cali vs Macara | Score: 0-0 | Over 2.5 -> ❌ Κουβάς
