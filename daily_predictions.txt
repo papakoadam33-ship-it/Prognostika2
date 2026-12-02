@@ -1,12 +1,12 @@
 STATS|78.2|22.1
-🏆 Γερμανία DFB Pokal 🇩🇪|Holstein Kiel vs 1. FC Köln|01/12 19:00|Over 2.5 1.55 (64.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: 1. FC Köln (69.3%) | Πιθανό Σκορ: 0-2 (10.0%)
-🏆 Γερμανία DFB Pokal 🇩🇪|VfB Stuttgart vs Dynamo Dresden|01/12 19:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: VfB Stuttgart (87.9%) | Πιθανό Σκορ: 2-0 (18.9%)
-🏆 Copa del Rey|Antequera CF vs Levante|01/12 20:00|Over 2.5 1.70 (58.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Levante (71.7%) | Πιθανό Σκορ: 0-1 (13.0%)
-🏆 Copa del Rey|Reus FC Reddis vs Real Racing Club de Santander|01/12 20:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Real Racing Club de Santander (83.4%) | Πιθανό Σκορ: 0-2 (17.1%)
-🏆 Copa del Rey|SD Huesca vs Girona|01/12 20:30|Over 2.5 1.85 (54.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Girona (66.0%) | Πιθανό Σκορ: 0-1 (12.0%)
-🏆 Copa del Rey|Albacete vs Las Palmas|01/12 21:00|Over 2.5 1.63 (61.3%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Albacete (62.3%) | Πιθανό Σκορ: 1-1 (9.8%)
-🏆 Copa del Rey|SD Ponferradina vs Andorra CF|01/12 21:00|Over 2.5 1.88 (53.2%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: SD Ponferradina (55.2%) | Πιθανό Σκορ: 1-1 (12.1%)
-🏆 League 1|Leyton Orient vs Peterborough United|01/12 21:00|Over 2.5 1.58 (63.3%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Leyton Orient (61.0%) | Πιθανό Σκορ: 1-1 (9.9%)
+🏆 Γερμανία DFB Pokal 🇩🇪|1. FC Kaiserslautern vs SC Freiburg|02/12 19:00|Over 2.5 1.66 (60.2%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: SC Freiburg (74.7%) | Πιθανό Σκορ: 0-2 (11.7%)
+🏆 Γερμανία DFB Pokal 🇩🇪|Bayer Leverkusen vs RB Leipzig|02/12 19:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Bayer Leverkusen (64.7%) | Πιθανό Σκορ: 1-0 (11.7%)
+🏆 Copa del Rey|AD Ceuta FC vs Cádiz CF|02/12 19:30|Over 2.5 1.79 (55.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: AD Ceuta FC (50.4%) | Πιθανό Σκορ: 1-1 (12.2%)
+🏆 Copa del Rey|Club Portugalete vs Deportivo La Coruña|02/12 20:00|Over 2.5 1.62 (61.7%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Deportivo La Coruña (81.6%) | Πιθανό Σκορ: 0-2 (13.9%)
+🏆 Ισπανία LaLiga 2 🇪🇸|Real Sociedad vs Real Madrid|02/12 20:00|Over 2.5 1.28 (78.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Real Madrid (82.7%) | Πιθανό Σκορ: 0-2 (14.3%)
+🏆 Copa del Rey|UE Sant Andreu vs SD Eibar|02/12 20:00|Over 2.5 1.71 (58.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: SD Eibar (60.8%) | Πιθανό Σκορ: 1-1 (11.7%)
+🏆 Copa del Rey|Almería vs Granada CF|02/12 21:00|Over 2.5 1.71 (58.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Almería (65.1%) | Πιθανό Σκορ: 1-0 (11.8%)
+🏆 Copa del Rey|Cultural Leonesa vs CD Castellón|02/12 21:00|Over 2.5 1.83 (54.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: CD Castellón (68.1%) | Πιθανό Σκορ: 0-1 (12.4%)
 --- ΠΡΟΣΦΑΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ (RESULTS) ---
 🏁 Tigre vs Alianza Atletico | Score: 2-0 | Over 2.5 -> ❌ Χάθηκε στο γκολ
 🏁 America de Cali vs Macara | Score: 0-0 | Over 2.5 -> ❌ Κουβάς
