@@ -1,12 +1,12 @@
 STATS|78.2|22.1
-🏆 K League 1|Seoul E-Land FC vs Gwangju FC|09/12 12:00|Over 1.5 1.36 (73.3%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Gwangju FC (51.2%) | Πιθανό Σκορ: 1-1 (13.3%)
-🏆 UEFA Champions League|Real Betis vs Como|09/12 19:45|Over 2.5 1.52 (65.8%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Real Betis (50.5%) | Πιθανό Σκορ: 1-1 (10.4%)
-🏆 UEFA Champions League|ŠK Slovan Bratislava vs Shakhtar Donetsk|09/12 19:45|Over 2.5 1.79 (55.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Shakhtar Donetsk (74.9%) | Πιθανό Σκορ: 0-2 (11.7%)
-🏆 Serie B - Italy|Hellas Verona vs Avellino|09/12 20:00|Over 2.5 1.77 (56.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Hellas Verona (71.8%) | Πιθανό Σκορ: 1-0 (13.0%)
-🏆 Serie B - Italy|Arezzo vs Cesena FC|09/12 21:00|Over 1.5 1.47 (68.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Cesena FC (55.2%) | Πιθανό Σκορ: 1-1 (13.1%)
-🏆 Serie B - Italy|Palermo vs Cremonese|09/12 21:00|Over 2.5 1.68 (59.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Palermo (68.8%) | Πιθανό Σκορ: 1-0 (12.5%)
-🏆 Serie B - Italy|Empoli vs Südtirol|09/12 21:00|Over 1.5 1.41 (71.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Empoli (54.0%) | Πιθανό Σκορ: 1-1 (13.2%)
-🏆 EFL Trophy|Plymouth Argyle vs Peterborough United|09/12 21:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Plymouth Argyle (75.3%) | Πιθανό Σκορ: 2-0 (13.9%)
+🏆 Saudi Pro League|Abha Club vs Al-Riyadh|10/12 14:30|Over 2.5 1.75 (57.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Abha Club (57.4%) | Πιθανό Σκορ: 1-1 (12.0%)
+🏆 Saudi Pro League|Al-Faisaly KSA FC vs Al-Khaleej|10/12 16:45|Over 2.5 1.65 (60.6%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Al-Faisaly KSA FC (50.5%) | Πιθανό Σκορ: 1-1 (10.4%)
+🏆 UEFA Europa Conference League|FC Kairat vs Universitatea Craiova|10/12 17:30|Over 1.5 1.64 (61.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Universitatea Craiova (56.9%) | Πιθανό Σκορ: 0-1 (13.1%)
+🏆 Saudi Pro League|Diriyah Club vs Al-Fayha|10/12 19:30|Over 2.5 1.60 (62.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Diriyah Club (71.1%) | Πιθανό Σκορ: 2-0 (10.5%)
+🏆 UEFA Europa League|AZ Alkmaar vs SK Sturm Graz|10/12 19:45|Over 2.5 1.48 (67.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: AZ Alkmaar (82.1%) | Πιθανό Σκορ: 2-0 (14.1%)
+🏆 UEFA Europa League|Anderlecht vs TSG Hoffenheim|10/12 19:45|Over 2.5 1.48 (67.6%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: TSG Hoffenheim (51.2%) | Πιθανό Σκορ: 1-1 (10.4%)
+🏆 UEFA Europa Conference League|Riga FC vs Atalanta BC|10/12 19:45|Over 2.5 1.52 (65.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Atalanta BC (80.6%) | Πιθανό Σκορ: 0-2 (13.6%)
+🏆 UEFA Europa League|Marseille vs Celta Vigo|10/12 19:45|Over 2.5 1.80 (55.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Marseille (54.2%) | Πιθανό Σκορ: 1-1 (12.2%)
 --- ΠΡΟΣΦΑΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ (RESULTS) ---
 🏁 Tigre vs Alianza Atletico | Score: 2-0 | Over 2.5 -> ❌ Χάθηκε στο γκολ
 🏁 America de Cali vs Macara | Score: 0-0 | Over 2.5 -> ❌ Κουβάς
