@@ -1,14 +1,13 @@
 STATS|78.2|22.1
-🏆 A-League|Central Coast Mariners vs Brisbane Roar|12/12 08:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Brisbane Roar (98.7%) | Πιθανό Σκορ: 0-2 (23.9%)
-🏆 J League|Gamba Osaka vs Tokyo Verdy|12/12 09:00|Under 2.5 1.73 (57.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Gamba Osaka (91.4%) | Πιθανό Σκορ: 2-0 (22.2%)
-🏆 A-League|Melbourne Victory vs Newcastle Jets FC|12/12 10:40|Over 2.5 1.44 (69.4%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Melbourne Victory (67.3%) | Πιθανό Σκορ: 2-1 (9.9%)
-🏆 Turkey Super League|Erzurum BB vs Kasimpasa SK|12/12 12:30|Over 1.5 1.48 (67.4%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Erzurum BB (54.0%) | Πιθανό Σκορ: 1-1 (13.2%)
-🏆 Frauen-Bundesliga|Werder Bremen vs Eintracht Frankfurt|12/12 13:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Eintracht Frankfurt (66.7%) | Πιθανό Σκορ: 0-1 (12.1%)
-🏆 Γερμανία DFB Pokal 🇩🇪|Eintracht Braunschweig vs Karlsruher SC|12/12 14:00|Over 2.5 1.59 (62.9%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Eintracht Braunschweig (63.6%) | Πιθανό Σκορ: 2-1 (9.8%)
-🏆 Γερμανία DFB Pokal 🇩🇪|Holstein Kiel vs Hannover 96|12/12 14:00|Over 2.5 1.67 (59.9%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Holstein Kiel (54.6%) | Πιθανό Σκορ: 1-1 (10.3%)
-🏆 Γερμανία DFB Pokal 🇩🇪|Hertha Berlin vs SV Darmstadt 98|12/12 14:00|Over 2.5 1.38 (72.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Hertha Berlin (86.5%) | Πιθανό Σκορ: 2-0 (15.6%)
-🏆 League 1|Burton Albion vs Reading|12/12 14:30|Over 2.5 1.72 (58.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Reading (73.9%) | Πιθανό Σκορ: 0-2 (11.4%)
-🏆 League 2|Chesterfield FC vs Grimsby Town|12/12 14:30|Over 2.5 1.70 (58.8%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Chesterfield FC (65.4%) | Πιθανό Σκορ: 2-1 (9.9%)
+🏆 MLS|New England Revolution vs Charlotte FC|13/12 01:30|Under 2.5 1.01 (99.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: New England Revolution (99.3%) | Πιθανό Σκορ: 1-0 (28.9%)
+🏆 MLS|Vancouver Whitecaps FC vs St. Louis City SC|13/12 04:00|Over 2.5 1.64 (61.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Vancouver Whitecaps FC (79.6%) | Πιθανό Σκορ: 2-0 (13.2%)
+🏆 J League|Yokohama F Marinos vs V-Varen Nagasaki|13/12 06:00|Over 2.5 1.65 (60.6%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Yokohama F Marinos (71.7%) | Πιθανό Σκορ: 2-0 (10.7%)
+🏆 J League|Fagiano Okayama vs Kashiwa Reysol|13/12 07:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Kashiwa Reysol (69.7%) | Πιθανό Σκορ: 0-1 (12.7%)
+🏆 J League|Hiroshima Sanfrecce FC vs Kashima Antlers|13/12 07:00|Over 2.5 1.80 (55.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Hiroshima Sanfrecce FC (61.8%) | Πιθανό Σκορ: 1-1 (11.6%)
+🏆 J League|Kyoto Purple Sanga vs JEF United Chiba|13/12 07:00|Over 2.5 1.98 (50.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Kyoto Purple Sanga (60.6%) | Πιθανό Σκορ: 1-1 (11.7%)
+🏆 J League|Avispa Fukuoka vs FC Tokyo|13/12 08:00|Over 2.5 2.00 (50.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: FC Tokyo (84.7%) | Πιθανό Σκορ: 0-2 (17.6%)
+🏆 J League|Urawa Red Diamonds vs Kawasaki Frontale|13/12 08:00|Over 2.5 1.51 (66.2%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Urawa Red Diamonds (54.7%) | Πιθανό Σκορ: 1-1 (10.3%)
+🏆 J League|Nagoya Grampus vs Mito HollyHock|13/12 08:00|Over 2.5 1.93 (51.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Nagoya Grampus (74.1%) | Πιθανό Σκορ: 2-0 (13.5%)
 --- ΠΡΟΣΦΑΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ (RESULTS) ---
 🏁 Tigre vs Alianza Atletico | Score: 2-0 | Over 2.5 -> ❌ Χάθηκε στο γκολ
 🏁 America de Cali vs Macara | Score: 0-0 | Over 2.5 -> ❌ Κουβάς
