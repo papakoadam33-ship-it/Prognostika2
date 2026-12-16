@@ -1,12 +1,12 @@
 STATS|78.2|22.1
-🏆 A-League|Adelaide United vs Brisbane Roar|15/12 10:30|Over 2.5 1.54 (64.9%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Adelaide United (55.1%) | Πιθανό Σκορ: 1-1 (10.3%)
-🏆 Saudi Pro League|Al-Hazem vs Al-Qadsiah|15/12 16:50|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Al-Qadsiah (85.5%) | Πιθανό Σκορ: 0-2 (17.9%)
-🏆 Saudi Pro League|Al-Ahli vs Al-Ettifaq|15/12 19:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Al-Ahli (84.7%) | Πιθανό Σκορ: 2-0 (17.6%)
-🏆 Copa del Rey|CE Europa vs Málaga|15/12 20:00|Over 2.5 1.64 (61.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Málaga (59.5%) | Πιθανό Σκορ: 1-1 (11.8%)
-🏆 Copa del Rey|Zamora CF vs Real Betis|15/12 20:00|Over 2.5 1.57 (63.7%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Real Betis (83.7%) | Πιθανό Σκορ: 0-2 (14.6%)
-🏆 League 1|Barnsley vs Milton Keynes Dons|15/12 21:45|Over 2.5 1.46 (68.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Milton Keynes Dons (60.2%) | Πιθανό Σκορ: 1-1 (10.0%)
-🏆 League 2|Colchester United vs Port Vale|15/12 21:45|Over 2.5 1.85 (54.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Port Vale (61.2%) | Πιθανό Σκορ: 1-1 (11.6%)
-🏆 League 1|Doncaster Rovers vs Oxford United|15/12 21:45|Over 2.5 1.55 (64.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Oxford United (60.8%) | Πιθανό Σκορ: 1-1 (9.9%)
+🏆 J League|Kashima Antlers vs FC Machida Zelvia|16/12 12:00|Over 1.5 1.46 (68.7%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Kashima Antlers (53.3%) | Πιθανό Σκορ: 1-1 (13.2%)
+🏆 J League|Gamba Osaka vs Kashiwa Reysol|16/12 12:00|Over 2.5 1.70 (58.8%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Kashiwa Reysol (66.2%) | Πιθανό Σκορ: 1-2 (9.9%)
+🏆 Saudi Pro League|Al-Fateh vs Al-Kholood|16/12 16:30|Over 2.5 1.52 (65.8%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Al-Kholood (55.6%) | Πιθανό Σκορ: 1-1 (10.3%)
+🏆 Saudi Pro League|Al-Shabab vs Neom|16/12 16:45|Over 2.5 1.57 (63.7%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Al-Shabab (64.5%) | Πιθανό Σκορ: 2-1 (9.9%)
+🏆 Saudi Pro League|Al-Fayha vs Al-Nassr|16/12 18:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Al-Nassr (85.7%) | Πιθανό Σκορ: 0-2 (18.0%)
+🏆 Super League - Greece|Atromitos Athens vs AEK Athens|16/12 19:00|Over 2.5 1.62 (61.7%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: AEK Athens (82.8%) | Πιθανό Σκορ: 0-2 (14.3%)
+🏆 Copa del Rey|Girona vs Alavés|16/12 20:00|Over 2.5 1.79 (55.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Alavés (55.0%) | Πιθανό Σκορ: 1-1 (12.1%)
+🏆 Copa del Rey|CD Castellón vs Albacete|16/12 20:00|Over 2.5 1.62 (61.7%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: CD Castellón (79.0%) | Πιθανό Σκορ: 2-0 (13.0%)
 --- ΠΡΟΣΦΑΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ (RESULTS) ---
 🏁 Tigre vs Alianza Atletico | Score: 2-0 | Over 2.5 -> ❌ Χάθηκε στο γκολ
 🏁 America de Cali vs Macara | Score: 0-0 | Over 2.5 -> ❌ Κουβάς
