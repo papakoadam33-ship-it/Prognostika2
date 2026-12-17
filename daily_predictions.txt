@@ -1,12 +1,12 @@
 STATS|78.2|22.1
 🏆 Saudi Pro League|Al-Riyadh vs Al-Ittihad|17/12 16:45|Over 2.5 1.45 (69.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Al-Ittihad (79.5%) | Πιθανό Σκορ: 0-2 (13.2%)
-🏆 Saudi Pro League|Al-Hilal vs Abha Club|17/12 18:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Al-Hilal (95.6%) | Πιθανό Σκορ: 2-0 (22.4%)
-🏆 Copa del Rey|Andorra CF vs Tenerife|17/12 20:00|Over 1.5 1.40 (71.4%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Andorra CF (65.4%) | Πιθανό Σκορ: 1-0 (15.1%)
-🏆 Copa del Rey|Cádiz CF vs Sporting Gijón|17/12 20:00|Over 2.5 1.74 (57.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Sporting Gijón (50.2%) | Πιθανό Σκορ: 1-1 (12.2%)
-🏆 Ekstraklasa - Poland|Wisła Płock vs Lech Poznań|17/12 21:00|Over 2.5 1.62 (61.7%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Lech Poznań (67.6%) | Πιθανό Σκορ: 1-2 (9.9%)
-🏆 UEFA Europa Conference League|Inter Club d'Escaldes vs AGF Aarhus|17/12 22:00|Over 2.5 1.62 (61.7%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: AGF Aarhus (80.1%) | Πιθανό Σκορ: 0-2 (13.4%)
-🏆 UEFA Europa Conference League|AS Monaco vs Lincoln Red Imps FC|17/12 22:00|Over 2.5 1.16 (86.2%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: AS Monaco (97.8%) | Πιθανό Σκορ: 3-0 (20.8%)
-🏆 UEFA Europa Conference League|Ajax vs Getafe|17/12 22:00|Over 2.5 1.57 (63.7%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Ajax (83.1%) | Πιθανό Σκορ: 2-0 (14.4%)
+🏆 Saudi Pro League|Al-Hilal vs Abha Club|17/12 18:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Al-Hilal (96.2%) | Πιθανό Σκορ: 2-0 (22.6%)
+🏆 Eliteserien - Norway|Kongsvinger vs HamKam|17/12 19:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: HamKam (56.2%) | Πιθανό Σκορ: 1-1 (12.1%)
+🏆 Copa del Rey|Andorra CF vs Tenerife|17/12 20:00|Over 1.5 1.36 (73.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Andorra CF (71.2%) | Πιθανό Σκορ: 1-0 (16.4%)
+🏆 Copa del Rey|Cádiz CF vs Sporting Gijón|17/12 20:00|Over 2.5 1.80 (55.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Cádiz CF (50.5%) | Πιθανό Σκορ: 1-1 (12.2%)
+🏆 Ekstraklasa - Poland|Wisła Płock vs Lech Poznań|17/12 21:00|Over 2.5 1.61 (62.1%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Lech Poznań (66.8%) | Πιθανό Σκορ: 1-2 (9.9%)
+🏆 UEFA Europa Conference League|Inter Club d'Escaldes vs AGF Aarhus|17/12 22:00|Over 2.5 1.62 (61.7%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: AGF Aarhus (82.0%) | Πιθανό Σκορ: 0-2 (14.0%)
+🏆 UEFA Europa Conference League|AS Monaco vs Lincoln Red Imps FC|17/12 22:00|Over 2.5 1.15 (87.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: AS Monaco (98.1%) | Πιθανό Σκορ: 3-0 (21.0%)
 --- ΠΡΟΣΦΑΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ (RESULTS) ---
 🏁 Tigre vs Alianza Atletico | Score: 2-0 | Over 2.5 -> ❌ Χάθηκε στο γκολ
 🏁 America de Cali vs Macara | Score: 0-0 | Over 2.5 -> ❌ Κουβάς
