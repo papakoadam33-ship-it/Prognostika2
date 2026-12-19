@@ -1,12 +1,13 @@
 STATS|78.2|22.1
-🏆 MLS|Vancouver Whitecaps FC vs New England Revolution|19/12 04:00|Over 2.5 1.69 (59.2%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Vancouver Whitecaps FC (80.5%) | Πιθανό Σκορ: 2-0 (13.5%)
-🏆 A-League|Wellington Phoenix FC vs Auckland FC|19/12 06:00|Over 2.5 1.96 (51.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Wellington Phoenix FC (63.6%) | Πιθανό Σκορ: 1-0 (11.5%)
-🏆 J League|JEF United Chiba vs Cerezo Osaka|19/12 06:00|Over 2.5 1.87 (53.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: JEF United Chiba (52.6%) | Πιθανό Σκορ: 1-1 (12.2%)
-🏆 J League|Kyoto Purple Sanga vs Fagiano Okayama|19/12 06:00|Over 1.5 1.62 (61.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Kyoto Purple Sanga (55.4%) | Πιθανό Σκορ: 1-1 (13.1%)
-🏆 J League|Mito HollyHock vs FC Tokyo|19/12 07:00|Over 2.5 1.95 (51.3%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: FC Tokyo (85.0%) | Πιθανό Σκορ: 0-2 (17.7%)
-🏆 J League|Nagoya Grampus vs Hiroshima Sanfrecce FC|19/12 07:00|Over 2.5 1.63 (61.3%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Hiroshima Sanfrecce FC (63.8%) | Πιθανό Σκορ: 1-2 (9.8%)
-🏆 J League|Avispa Fukuoka vs Shimizu S Pulse|19/12 07:30|Under 2.5 1.56 (64.1%) 🔥 VALUE BET IDENTIFIED ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Avispa Fukuoka (52.6%) | Πιθανό Σκορ: 0-0 (15.7%)
-🏆 J League|V-Varen Nagasaki vs Urawa Red Diamonds|19/12 07:30|Over 2.5 1.69 (59.2%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Urawa Red Diamonds (70.4%) | Πιθανό Σκορ: 0-2 (10.3%)
+🏆 A-League|Melbourne City vs Melbourne Victory|19/12 10:40|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Melbourne City (62.1%) | Πιθανό Σκορ: 1-1 (11.5%)
+🏆 Turkey Super League|Torku Konyaspor vs Eyüpspor|19/12 12:30|Over 2.5 1.93 (51.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Torku Konyaspor (92.0%) | Πιθανό Σκορ: 2-0 (20.7%)
+🏆 Frauen-Bundesliga|1. FC Köln vs VfB Stuttgart|19/12 13:00|Over 2.5 1.55 (64.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: 1. FC Köln (73.5%) | Πιθανό Σκορ: 2-0 (11.3%)
+🏆 Γερμανία DFB Pokal 🇩🇪|VfL Wolfsburg vs Arminia Bielefeld|19/12 14:00|Over 2.5 1.82 (54.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: VfL Wolfsburg (70.1%) | Πιθανό Σκορ: 1-0 (12.7%)
+🏆 Γερμανία DFB Pokal 🇩🇪|Karlsruher SC vs Dynamo Dresden|19/12 14:00|Over 2.5 1.55 (64.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Dynamo Dresden (55.0%) | Πιθανό Σκορ: 1-1 (10.3%)
+🏆 Γερμανία DFB Pokal 🇩🇪|FC St. Pauli vs Hertha Berlin|19/12 14:00|Over 2.5 1.50 (66.7%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Hertha Berlin (57.6%) | Πιθανό Σκορ: 1-1 (10.2%)
+🏆 Coupe de France|Les Ulis vs Saint-Ouen-l'Aumône|19/12 14:00|Over 2.5 1.77 (56.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Saint-Ouen-l'Aumône (58.8%) | Πιθανό Σκορ: 1-1 (11.9%)
+🏆 League 1|Barnsley vs Huddersfield Town|19/12 14:30|Over 2.5 1.55 (64.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Huddersfield Town (71.2%) | Πιθανό Σκορ: 0-2 (10.6%)
+🏆 Αγγλία Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿|Birmingham City vs West Ham United|19/12 14:30|Over 2.5 1.80 (55.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: West Ham United (52.4%) | Πιθανό Σκορ: 1-1 (12.2%)
 --- ΠΡΟΣΦΑΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ (RESULTS) ---
 🏁 Tigre vs Alianza Atletico | Score: 2-0 | Over 2.5 -> ❌ Χάθηκε στο γκολ
 🏁 America de Cali vs Macara | Score: 0-0 | Over 2.5 -> ❌ Κουβάς
