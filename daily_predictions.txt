@@ -1,12 +1,13 @@
 STATS|78.2|22.1
-🏆 A-League|Adelaide United vs Newcastle Jets FC|20/12 10:00|Over 2.5 1.34 (74.6%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Adelaide United (55.4%) | Πιθανό Σκορ: 1-1 (10.3%)
-🏆 Turkey Super League|Genclerbirligi SK vs Çorum FK|20/12 12:30|Over 2.5 1.91 (52.4%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Genclerbirligi SK (50.0%) | Πιθανό Σκορ: 1-1 (12.2%)
-🏆 Dutch Eredivisie|NEC Nijmegen vs ADO Den Haag|20/12 13:15|Over 2.5 1.35 (74.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: NEC Nijmegen (80.3%) | Πιθανό Σκορ: 2-0 (13.5%)
-🏆 Serie A - Italy|Fiorentina vs Bologna|20/12 13:30|Over 2.5 1.88 (53.2%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Fiorentina (62.0%) | Πιθανό Σκορ: 1-1 (11.5%)
-🏆 Premiership - Scotland|Aberdeen vs Celtic|20/12 14:00|Over 2.5 1.44 (69.4%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Celtic (80.6%) | Πιθανό Σκορ: 0-2 (13.6%)
-🏆 Γερμανία DFB Pokal 🇩🇪|1. FC Heidenheim vs Eintracht Braunschweig|20/12 14:30|Over 2.5 1.45 (69.0%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: 1. FC Heidenheim (67.9%) | Πιθανό Σκορ: 2-1 (9.9%)
-🏆 Γερμανία DFB Pokal 🇩🇪|Hannover 96 vs 1. FC Kaiserslautern|20/12 14:30|Over 2.5 1.56 (64.1%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Hannover 96 (57.7%) | Πιθανό Σκορ: 1-1 (10.2%)
+🏆 A-League|Adelaide United vs Newcastle Jets FC|20/12 10:00|Under 2.5 1.14 (87.7%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Adelaide United (73.6%) | Πιθανό Σκορ: 1-0 (21.4%)
+🏆 Turkey Super League|Genclerbirligi SK vs Çorum FK|20/12 12:30|Over 1.5 1.47 (68.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Çorum FK (51.4%) | Πιθανό Σκορ: 1-1 (13.2%)
+🏆 Dutch Eredivisie|NEC Nijmegen vs ADO Den Haag|20/12 13:15|Over 2.5 1.37 (73.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: NEC Nijmegen (81.3%) | Πιθανό Σκορ: 2-0 (13.8%)
+🏆 Serie A - Italy|Fiorentina vs Bologna|20/12 13:30|Over 2.5 1.87 (53.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Fiorentina (62.9%) | Πιθανό Σκορ: 1-1 (11.4%)
+🏆 Premiership - Scotland|Aberdeen vs Celtic|20/12 14:00|Over 2.5 1.41 (70.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Celtic (83.0%) | Πιθανό Σκορ: 0-2 (14.4%)
+🏆 Γερμανία DFB Pokal 🇩🇪|1. FC Heidenheim vs Eintracht Braunschweig|20/12 14:30|Over 2.5 1.47 (68.0%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: 1. FC Heidenheim (66.9%) | Πιθανό Σκορ: 2-1 (9.9%)
+🏆 Γερμανία DFB Pokal 🇩🇪|Hannover 96 vs 1. FC Kaiserslautern|20/12 14:30|Over 2.5 1.56 (64.1%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Hannover 96 (58.4%) | Πιθανό Σκορ: 1-1 (10.1%)
 🏆 Γερμανία DFB Pokal 🇩🇪|VfB Stuttgart II vs 1. FC Saarbrücken|20/12 14:30|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: VfB Stuttgart II (51.0%) | Πιθανό Σκορ: 1-1 (12.2%)
+🏆 Belgium First Div|Standard Liege vs Anderlecht|20/12 14:30|Over 2.5 1.78 (56.2%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Anderlecht (62.6%) | Πιθανό Σκορ: 1-2 (9.8%)
 --- ΠΡΟΣΦΑΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ (RESULTS) ---
 🏁 Tigre vs Alianza Atletico | Score: 2-0 | Over 2.5 -> ❌ Χάθηκε στο γκολ
 🏁 America de Cali vs Macara | Score: 0-0 | Over 2.5 -> ❌ Κουβάς
