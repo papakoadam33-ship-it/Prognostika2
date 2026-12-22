@@ -1,13 +1,12 @@
 STATS|78.2|22.1
-🏆 Primeira Liga - Portugal|Famalicão vs FC Porto|21/12 22:48|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: FC Porto (99.3%) | Πιθανό Σκορ: 0-2 (24.2%)
-🏆 Primeira Liga - Portugal|Braga vs Académico de Viseu|22/12 20:45|Over 2.5 1.70 (58.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Braga (86.6%) | Πιθανό Σκορ: 2-0 (15.7%)
-🏆 EFL Trophy|Wycombe Wanderers vs Arsenal U21|22/12 21:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Wycombe Wanderers (80.2%) | Πιθανό Σκορ: 2-0 (15.7%)
-🏆 EFL Trophy|Barnet vs Leicester City|22/12 21:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Leicester City (74.8%) | Πιθανό Σκορ: 0-2 (13.7%)
-🏆 EFL Trophy|Notts County vs Blackpool|22/12 21:00|Over 2.5 1.62 (61.7%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Notts County (61.1%) | Πιθανό Σκορ: 1-1 (9.9%)
-🏆 EFL Trophy|Luton vs Crystal Palace U21|22/12 21:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Luton (92.4%) | Πιθανό Σκορ: 2-0 (20.9%)
-🏆 League 1|Mansfield Town vs Leyton Orient|22/12 21:45|Over 2.5 1.55 (64.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Mansfield Town (62.2%) | Πιθανό Σκορ: 1-1 (9.8%)
-🏆 Primeira Liga - Portugal|Sporting Lisbon vs Estoril|22/12 22:45|Over 2.5 1.35 (74.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Sporting Lisbon (93.3%) | Πιθανό Σκορ: 2-0 (18.2%)
-🏆 Super League - Greece|Olympiakos Piraeus vs AEK Athens|23/12 20:00|Over 2.5 1.75 (57.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Olympiakos Piraeus (71.7%) | Πιθανό Σκορ: 1-0 (13.0%)
+🏆 Primeira Liga - Portugal|Braga vs Académico de Viseu|22/12 20:45|Over 2.5 1.67 (59.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Braga (83.5%) | Πιθανό Σκορ: 2-0 (14.6%)
+🏆 EFL Trophy|Wycombe Wanderers vs Arsenal U21|22/12 21:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Wycombe Wanderers (80.2%) | Πιθανό Σκορ: 2-0 (15.8%)
+🏆 EFL Trophy|Barnet vs Leicester City|22/12 21:00|Over 2.5 1.52 (65.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Leicester City (75.3%) | Πιθανό Σκορ: 0-2 (11.8%)
+🏆 EFL Trophy|Notts County vs Blackpool|22/12 21:00|Over 2.5 1.79 (55.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Notts County (64.2%) | Πιθανό Σκορ: 1-0 (11.7%)
+🏆 EFL Trophy|Luton vs Crystal Palace U21|22/12 21:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Luton (92.6%) | Πιθανό Σκορ: 2-0 (21.0%)
+🏆 League 1|Mansfield Town vs Leyton Orient|22/12 21:45|Over 2.5 1.55 (64.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Mansfield Town (61.7%) | Πιθανό Σκορ: 1-1 (9.9%)
+🏆 Primeira Liga - Portugal|Sporting Lisbon vs Estoril|22/12 22:45|Over 2.5 1.32 (75.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Sporting Lisbon (93.0%) | Πιθανό Σκορ: 2-0 (18.1%)
+🏆 Super League - Greece|Olympiakos Piraeus vs AEK Athens|23/12 20:00|Over 2.5 1.75 (57.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Olympiakos Piraeus (70.9%) | Πιθανό Σκορ: 1-0 (12.9%)
 --- ΠΡΟΣΦΑΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ (RESULTS) ---
 🏁 Tigre vs Alianza Atletico | Score: 2-0 | Over 2.5 -> ❌ Χάθηκε στο γκολ
 🏁 America de Cali vs Macara | Score: 0-0 | Over 2.5 -> ❌ Κουβάς
