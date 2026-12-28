@@ -1,15 +1,12 @@
 STATS|78.2|22.1
-🏆 Belgium First Div|KV Mechelen vs SV Zulte-Waregem|27/12 20:15|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: KV Mechelen (99.7%) | Πιθανό Σκορ: 2-0 (24.4%)
-🏆 Serie B - Italy|Sampdoria vs Hellas Verona|27/12 20:32|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Hellas Verona (98.3%) | Πιθανό Σκορ: 0-2 (23.7%)
-🏆 EPL|Crystal Palace vs Arsenal|27/12 21:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Arsenal (84.7%) | Πιθανό Σκορ: 0-2 (17.6%)
-🏆 A-League|Sydney FC vs Macarthur FC|28/12 10:00|Over 2.5 1.76 (56.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Sydney FC (67.6%) | Πιθανό Σκορ: 1-0 (12.3%)
-🏆 Primeira Liga - Portugal|CS Maritimo vs Braga|28/12 20:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Braga (74.9%) | Πιθανό Σκορ: 0-2 (13.7%)
-🏆 Primeira Liga - Portugal|Gil Vicente vs Arouca|28/12 20:45|Over 1.5 1.53 (65.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Gil Vicente (63.0%) | Πιθανό Σκορ: 1-0 (14.5%)
-🏆 Primeira Liga - Portugal|FC Porto vs Nacional|28/12 22:45|Over 2.5 1.32 (75.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: FC Porto (96.1%) | Πιθανό Σκορ: 3-0 (19.8%)
-🏆 A-League|Melbourne Victory vs Wellington Phoenix FC|29/12 10:45|Over 2.5 1.82 (54.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Melbourne Victory (56.0%) | Πιθανό Σκορ: 1-1 (12.1%)
+🏆 A-League|Sydney FC vs Macarthur FC|28/12 10:00|Over 2.5 1.71 (58.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Sydney FC (68.9%) | Πιθανό Σκορ: 2-0 (9.9%)
+🏆 Primeira Liga - Portugal|CS Maritimo vs Braga|28/12 20:00|Over 2.5 1.87 (53.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Braga (75.5%) | Πιθανό Σκορ: 0-2 (14.0%)
+🏆 Primeira Liga - Portugal|Gil Vicente vs Arouca|28/12 20:45|Over 1.5 1.54 (64.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Gil Vicente (63.2%) | Πιθανό Σκορ: 1-0 (14.6%)
+🏆 Primeira Liga - Portugal|FC Porto vs Nacional|28/12 22:45|Over 2.5 1.32 (75.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: FC Porto (96.4%) | Πιθανό Σκορ: 3-0 (19.9%)
+🏆 A-League|Melbourne Victory vs Wellington Phoenix FC|29/12 10:45|Over 2.5 1.84 (54.3%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Melbourne Victory (56.6%) | Πιθανό Σκορ: 1-1 (12.0%)
 🏆 Αγγλία Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿|Wrexham AFC vs Blackburn Rovers|29/12 20:00|Over 1.5 1.39 (71.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Wrexham AFC (72.3%) | Πιθανό Σκορ: 1-0 (16.7%)
-🏆 Primeira Liga - Portugal|Casa Pia vs Famalicão|29/12 20:45|Over 1.5 1.47 (68.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Famalicão (56.0%) | Πιθανό Σκορ: 1-1 (13.1%)
-🏆 EPL|Tottenham Hotspur vs Brighton and Hove Albion|29/12 21:30|Over 2.5 1.78 (56.2%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Brighton and Hove Albion (50.9%) | Πιθανό Σκορ: 1-1 (12.2%)
+🏆 Primeira Liga - Portugal|Casa Pia vs Famalicão|29/12 20:45|Over 1.5 1.47 (68.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Famalicão (55.8%) | Πιθανό Σκορ: 1-1 (13.1%)
+🏆 EPL|Tottenham Hotspur vs Brighton and Hove Albion|29/12 21:30|Over 2.5 1.77 (56.5%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Brighton and Hove Albion (51.6%) | Πιθανό Σκορ: 1-1 (12.2%)
 --- ΠΡΟΣΦΑΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ (RESULTS) ---
 🏁 Tigre vs Alianza Atletico | Score: 2-0 | Over 2.5 -> ❌ Χάθηκε στο γκολ
 🏁 America de Cali vs Macara | Score: 0-0 | Over 2.5 -> ❌ Κουβάς
