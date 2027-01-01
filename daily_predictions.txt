@@ -1,12 +1,13 @@
 STATS|78.2|22.1
-🏆 Αγγλία Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿|Millwall vs Wolverhampton Wanderers|01/01 14:30|Over 2.5 1.93 (51.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Wolverhampton Wanderers (62.8%) | Πιθανό Σκορ: 1-1 (11.4%)
-🏆 Saudi Pro League|Abha Club vs Al-Fateh|01/01 14:50|Over 2.5 1.73 (57.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Abha Club (64.2%) | Πιθανό Σκορ: 1-0 (11.6%)
-🏆 Saudi Pro League|Neom vs Al-Ahli|01/01 16:00|Over 2.5 1.62 (61.7%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Al-Ahli (57.6%) | Πιθανό Σκορ: 1-1 (10.2%)
-🏆 League 2|Accrington Stanley vs Shrewsbury Town|01/01 17:00|Over 1.5 1.39 (71.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Accrington Stanley (62.6%) | Πιθανό Σκορ: 1-0 (14.4%)
-🏆 League 2|Newport County vs Barnet|01/01 17:00|Over 2.5 1.85 (54.1%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Barnet (53.5%) | Πιθανό Σκορ: 1-1 (12.2%)
-🏆 League 1|Barnsley vs Notts County|01/01 17:00|Over 2.5 1.77 (56.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Notts County (53.5%) | Πιθανό Σκορ: 1-1 (10.4%)
-🏆 Αγγλία Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿|Birmingham City vs Portsmouth|01/01 17:00|Over 2.5 1.97 (50.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Birmingham City (75.4%) | Πιθανό Σκορ: 2-0 (13.9%)
-🏆 Αγγλία Championship 🏴󠁧󠁢󠁥󠁮󠁧󠁿|Derby County vs Blackburn Rovers|01/01 17:00|Over 1.5 1.41 (70.7%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Derby County (55.4%) | Πιθανό Σκορ: 1-1 (13.1%)
+🏆 EPL|Leeds United vs Everton|01/01 22:00|Over 2.5 1.90 (52.6%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Leeds United (97.1%) | Πιθανό Σκορ: 2-0 (23.1%)
+🏆 A-League|Wellington Phoenix FC vs Newcastle Jets FC|02/01 06:00|Over 2.5 1.35 (74.1%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Wellington Phoenix FC (64.1%) | Πιθανό Σκορ: 2-1 (9.9%)
+🏆 A-League|Sydney FC vs Brisbane Roar|02/01 10:40|Over 2.5 1.79 (55.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Sydney FC (72.6%) | Πιθανό Σκορ: 1-0 (13.2%)
+🏆 Serie A - Italy|Cagliari vs Genoa|02/01 13:30|Under 2.5 1.53 (65.4%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Cagliari (51.8%) | Πιθανό Σκορ: 0-0 (15.7%)
+🏆 EPL|Brighton and Hove Albion vs Manchester United|02/01 14:30|Over 2.5 1.51 (66.2%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Brighton and Hove Albion (70.0%) | Πιθανό Σκορ: 2-0 (10.2%)
+🏆 Premiership - Scotland|Dundee FC vs Dundee United|02/01 14:30|Over 2.5 1.62 (61.7%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Dundee United (58.5%) | Πιθανό Σκορ: 1-1 (10.1%)
+🏆 Ισπανία LaLiga 2 🇪🇸|Rayo Vallecano vs Atlético Madrid|02/01 15:00|Over 2.5 1.67 (59.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Atlético Madrid (73.6%) | Πιθανό Σκορ: 0-2 (11.3%)
+🏆 Ισπανία LaLiga 2 🇪🇸|SD Eibar vs Real Sociedad B|02/01 15:00|Over 2.5 1.74 (57.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: SD Eibar (71.5%) | Πιθανό Σκορ: 2-0 (10.7%)
+🏆 Saudi Pro League|Al-Faisaly KSA FC vs Al-Riyadh|02/01 15:30|Over 2.5 1.60 (62.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Al-Faisaly KSA FC (63.4%) | Πιθανό Σκορ: 2-1 (9.8%)
 --- ΠΡΟΣΦΑΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ (RESULTS) ---
 🏁 Tigre vs Alianza Atletico | Score: 2-0 | Over 2.5 -> ❌ Χάθηκε στο γκολ
 🏁 America de Cali vs Macara | Score: 0-0 | Over 2.5 -> ❌ Κουβάς
