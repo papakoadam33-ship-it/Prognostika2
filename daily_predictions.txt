@@ -1,12 +1,12 @@
 STATS|78.2|22.1
-🏆 A-League|Wellington Phoenix FC vs Newcastle Jets FC|02/01 06:00|Over 2.5 1.35 (74.1%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Wellington Phoenix FC (66.7%) | Πιθανό Σκορ: 2-1 (9.9%)
-🏆 A-League|Sydney FC vs Brisbane Roar|02/01 10:40|Over 2.5 1.76 (56.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Sydney FC (73.0%) | Πιθανό Σκορ: 1-0 (13.2%)
-🏆 Serie A - Italy|Cagliari vs Genoa|02/01 13:30|Under 2.5 1.53 (65.4%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Cagliari (51.1%) | Πιθανό Σκορ: 0-0 (15.7%)
-🏆 EPL|Brighton and Hove Albion vs Manchester United|02/01 14:30|Over 2.5 1.51 (66.2%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Brighton and Hove Albion (70.0%) | Πιθανό Σκορ: 2-0 (10.2%)
-🏆 Premiership - Scotland|Dundee FC vs Dundee United|02/01 14:30|Over 2.5 1.62 (61.7%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Dundee United (57.8%) | Πιθανό Σκορ: 1-1 (10.2%)
-🏆 Ισπανία LaLiga 2 🇪🇸|Rayo Vallecano vs Atlético Madrid|02/01 15:00|Over 2.5 1.67 (59.9%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Atlético Madrid (74.6%) | Πιθανό Σκορ: 0-2 (11.6%)
-🏆 Ισπανία LaLiga 2 🇪🇸|SD Eibar vs Real Sociedad B|02/01 15:00|Over 2.5 1.77 (56.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: SD Eibar (71.5%) | Πιθανό Σκορ: 2-0 (10.7%)
-🏆 Saudi Pro League|Al-Faisaly KSA FC vs Al-Riyadh|02/01 15:30|Over 2.5 1.60 (62.5%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Al-Faisaly KSA FC (63.4%) | Πιθανό Σκορ: 2-1 (9.8%)
+🏆 Serie A - Italy|Cagliari vs Genoa|02/01 13:30|Under 2.5 1.50 (66.7%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Genoa (50.3%) | Πιθανό Σκορ: 0-0 (15.7%)
+🏆 EPL|Brighton and Hove Albion vs Manchester United|02/01 14:30|Over 2.5 1.50 (66.7%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Brighton and Hove Albion (69.1%) | Πιθανό Σκορ: 2-0 (10.0%)
+🏆 Premiership - Scotland|Dundee FC vs Dundee United|02/01 14:30|Over 2.5 1.70 (58.8%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Dundee United (61.7%) | Πιθανό Σκορ: 1-1 (11.6%)
+🏆 Ισπανία LaLiga 2 🇪🇸|Rayo Vallecano vs Atlético Madrid|02/01 15:00|Over 2.5 1.64 (61.0%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Atlético Madrid (75.0%) | Πιθανό Σκορ: 0-2 (11.7%)
+🏆 Ισπανία LaLiga 2 🇪🇸|SD Eibar vs Real Sociedad B|02/01 15:00|Over 2.5 1.80 (55.6%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: SD Eibar (71.5%) | Πιθανό Σκορ: 2-0 (10.7%)
+🏆 Saudi Pro League|Al-Faisaly KSA FC vs Al-Riyadh|02/01 15:30|Over 2.5 1.62 (61.7%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Al-Faisaly KSA FC (54.9%) | Πιθανό Σκορ: 1-1 (10.3%)
+🏆 Serie A - Italy|Fiorentina vs Lazio|02/01 16:00|Over 2.5 1.44 (69.4%) ✨ 1ο Ημίχ. Over 1.5 (74.1%) | 1ο Γκολ: Lazio (63.3%) | Πιθανό Σκορ: 1-2 (9.8%)
+🏆 Serie A - Italy|Torino vs Venezia|02/01 16:00|Over 1.5 1.40 (71.4%) ✨ 1ο Ημίχ. Over 0.5 (82.0%) | 1ο Γκολ: Torino (57.9%) | Πιθανό Σκορ: 1-0 (13.4%)
 --- ΠΡΟΣΦΑΤΑ ΑΠΟΤΕΛΕΣΜΑΤΑ (RESULTS) ---
 🏁 Tigre vs Alianza Atletico | Score: 2-0 | Over 2.5 -> ❌ Χάθηκε στο γκολ
 🏁 America de Cali vs Macara | Score: 0-0 | Over 2.5 -> ❌ Κουβάς
